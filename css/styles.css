@@ -232,7 +232,7 @@ main {
     margin-top: 18px;
     background:
         linear-gradient(125deg, rgba(17, 36, 26, 0.92), rgba(23, 54, 38, 0.82)),
-        url("../images/web/Gathering time.jpg") center/cover;
+        url("../website/images/web/Gathering time.jpg") center/cover;
     color: var(--white);
 }
 
@@ -512,7 +512,7 @@ p {
     padding: 40px;
     background:
         linear-gradient(135deg, rgba(18, 44, 32, 0.96), rgba(31, 74, 56, 0.9)),
-        url("../images/web/worship night3.jpg") center/cover;
+        url("../website/images/web/worship night3.jpg") center/cover;
     animation: gentleZoom 18s ease-in-out infinite;
 }
 
@@ -642,6 +642,18 @@ p {
     vertical-align: middle;
 }
 
+.program-card {
+    background: linear-gradient(180deg, rgba(23, 54, 38, 0.08), rgba(255, 252, 247, 0.94));
+    border-color: rgba(16, 40, 29, 0.16);
+}
+
+.program-card h3,
+.program-card .program-meta span,
+.program-card .program-location,
+.program-card p {
+    color: var(--green-900);
+}
+
 .program-filters,
 .categories {
     display: flex;
@@ -672,7 +684,7 @@ p {
 .featured-program {
     background:
         linear-gradient(155deg, rgba(23, 54, 38, 0.96), rgba(40, 82, 62, 0.9)),
-        url("../images/web/photo_2026-04-06_23-35-34.jpg") center/cover;
+        url("../website/images/web/photo_2026-04-06_23-35-34.jpg") center/cover;
     color: var(--white);
     box-shadow: var(--shadow-deep);
     animation: softGlow 7s ease-in-out infinite;
@@ -710,7 +722,7 @@ p {
     padding: 44px;
     background:
         linear-gradient(135deg, rgba(19, 45, 33, 0.9), rgba(23, 54, 38, 0.82)),
-        url("../images/web/yup.jpg") center/cover;
+        url("../website/images/web/yup.jpg") center/cover;
     color: var(--white);
     animation: gentleZoom 18s ease-in-out infinite;
 }
@@ -739,19 +751,19 @@ p {
 .location-hero {
     background:
         linear-gradient(135deg, rgba(19, 45, 33, 0.92), rgba(23, 54, 38, 0.78)),
-        url("../images/web/Dilla_University.png") center/cover;
+        url("../website/images/web/Dilla_University.png") center/cover;
 }
 
 .contact-hero {
     background:
         linear-gradient(135deg, rgba(19, 45, 33, 0.92), rgba(23, 54, 38, 0.78)),
-        url("../images/web/worship night1.jpg") center/cover;
+        url("../website/images/web/worship night1.jpg") center/cover;
 }
 
 .memory-hero {
     background:
         linear-gradient(135deg, rgba(19, 45, 33, 0.92), rgba(23, 54, 38, 0.78)),
-        url("../images/web/good time.jpg") center/cover;
+        url("../website/images/web/good time.jpg") center/cover;
 }
 
 .fact-tile strong,

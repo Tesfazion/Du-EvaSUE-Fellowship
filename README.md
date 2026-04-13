@@ -1,59 +1,76 @@
-# DU EvaSUE Fellowship Website 🚀
+# DU EvaSUE Fellowship Website
 
-**Enhanced fellowship Version**: Fully refactored for modern visuals - multi-layered gradients, glassmorphism, 3D transforms, masonry gallery, Amharic typography, staggered animations, parallax hero, advanced lightbox. No solid colors; all structured with textures/glows/hovers.
+A responsive website for the Dilla University Evangelical Christian Students Fellowship (EvaSUE). This project presents fellowship programs, worship activities, ministry teams, fellowship memories, and contact details in a polished, accessible web experience.
 
-## ✨ Key Professional Features
+## Overview
 
-- **Visual Excellence**: Multi-gradient backgrounds (blues/purples/pinks), radial textures, glass effects, gradient text/borders, shimmer animations
-- **Interactive Gallery**: Masonry layout (CSS columns), category filtering with scale/fade transitions, enhanced lightbox with nav/close
-- **Smooth Animations**: IntersectionObserver scroll triggers, hero parallax/float/glow, CTA shine, card hover lifts
-- **Typography**: Poppins + Noto Sans Ethiopic (Amharic perfect support), gradient clips, responsive sizing
-- **Responsive**: Perfect mobile/tablet/desktop with masonry breakpoints
-- **Performance**: Lazy loading images, optimized animations (transform/opacity only)
+The website is designed to promote fellowship engagement through a clean layout, modern visual styling, and responsive interactions. It includes:
 
-## 📁 Structure
+- A featured worship and ministry schedule section
+- A program gallery with image filtering and lightbox support
+- Fellowship memory pages with curated photo layouts
+- Contact and location pages for fellowship access
+
+## Key Features
+
+- Responsive layout for desktop, tablet, and mobile
+- Modern visual system with gradients, glassmorphism, and hover effects
+- Image gallery with category filtering and lightbox preview
+- Smooth scroll and reveal animations using JavaScript
+- Support for Amharic typography with appropriate font choices
+- Consistent content structure for ease of update
+
+## Project Structure
 
 ```
-website/
-├── index.html (Hero + 3 animated sections)
-├── contact.html (Gradient form + enhanced social)
-├── location.html (Styled Google Map embed)
-├── memory.html (Fixed gallery - 15+ verified images)
-├── css/styles.css (1330+ lines enhanced CSS)
-├── js/scripts.js (Advanced interactions)
-└── images/ (logo + web/ + memorypage/ subdirs)
+.
+├── contact.html
+├── index.html
+├── location.html
+├── memory.html
+├── css
+│   └── styles.css
+├── js
+│   └── scripts.js
+└── website
+    ├── css
+    │   └── styles.css
+    ├── images
+    │   ├── memorypage
+    │   └── web
+    └── js
+        └── scripts.js
 ```
 
-## 🎯 Run & Preview
+## Getting Started
 
-```bash
-# From project root
+1. Open the project folder in your code editor.
+2. Open `index.html` in a browser to preview the site.
+3. If using Windows, you can also run:
+
+```powershell
 start website/index.html
 ```
 
-## 🔧 Customization
+## Customization
 
-- **Social**: Update links in `contact.html`
-- **Images**: Add to `memorypage/` subdirs, extend gallery HTML
-- **Colors**: Edit gradient stops in `styles.css`
-- **Content**: Amharic/English sections in `index.html`
+- Update page content in `index.html`, `contact.html`, `location.html`, and `memory.html`
+- Change styling in `css/styles.css` or `website/css/styles.css`
+- Add or replace gallery images under `website/images/web` and `website/images/memorypage`
+- Adjust interactive behavior in `js/scripts.js` or `website/js/scripts.js`
 
-## 🛠 Technologies
+## Technologies
 
-- **HTML5** Semantic + data-aos attributes
-- **CSS3** Grid/Columns/Flex/Backdrop/Clip-path/Animations
-- **Vanilla JS** IntersectionObserver/Lightbox/Parallax
+- HTML5
+- CSS3
+- Vanilla JavaScript
 
-## ✅ Verified Improvements
+## Notes
 
-- Fixed all broken image paths (15+ valid)
-- Professional visual hierarchy (no solids)
-- Cross-browser animations
-- Perfect responsive breakpoints
-- SEO-friendly structure
+- Image references should match the existing directory structure.
+- The project uses responsive CSS grid and column layouts for consistent display across devices.
+- The program section is styled with green accents and transparent panel effects.
 
-**Ready for production!** Modern, engaging, fellowship-focused design complete.
+## Author
 
-## Developer
-
-Designed and developed by [Tesfatseyon Merkinh "Nani"](https://github.com/Tesfazion)
+Developed by Tesfatseyon Merkinh
